@@ -1,0 +1,4 @@
+# Win-python-netflix desktop Chrome profile & temporary runtime data
+Python/Scripts/Netflix/Data/
+__pycache__/
+*.pyc
